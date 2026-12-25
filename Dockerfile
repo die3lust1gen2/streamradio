@@ -1,4 +1,4 @@
-FROM bluenviron/mediamtx:1.22.1 AS mediamtx
+FROM bluenviron/mediamtx:1.23.0 AS mediamtx
 FROM alpine:latest
 
 #app defaults
